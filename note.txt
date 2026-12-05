@@ -1,2 +1,6 @@
 initial project 
+<<<<<<< HEAD
 login feature added
+
+data has been updated
+refs/remotes/origin/main
